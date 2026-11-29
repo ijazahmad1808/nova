@@ -33,7 +33,8 @@ export function ProgramsSection() {
       <div className="flex flex-col justify-between gap-6 px-8 pb-12 pt-24 md:flex-row md:items-end md:pt-32">
         <h2
           id="programs-heading"
-          className="font-display text-[3.5rem] font-light uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
+          data-reveal
+          className="font-display text-[2.9rem] sm:text-[3.5rem] font-light uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
         >
           PROGRAMS
         </h2>
@@ -49,6 +50,7 @@ export function ProgramsSection() {
         {PROGRAMS.map((program) => (
           <div
             key={program.index}
+            data-reveal
             className="grid grid-cols-[auto_1fr] items-baseline gap-6 border-t border-nav-border py-8 md:grid-cols-12 md:gap-10 md:py-12"
           >
             <span className="font-display text-5xl font-light tracking-tighter text-muted-foreground md:col-span-2 md:text-7xl">

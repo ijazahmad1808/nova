@@ -63,6 +63,7 @@ export function DiscoverSection() {
         {STATS.map((stat, i) => (
           <div
             key={stat.label}
+            data-reveal
             className={
               "flex flex-col items-center justify-center px-8 py-16 md:py-24" +
               (i > 0 ? " border-t border-nav-border md:border-l md:border-t-0" : "")
@@ -84,7 +85,7 @@ export function DiscoverSection() {
         <div className="mt-12 flex flex-col gap-6 md:mt-16 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="font-body text-[10px] uppercase tracking-[0.3em] text-muted-foreground md:text-xs">
-              Next launch — NOVA-9
+              Next flight — NOVA-9
             </p>
             <p className="mt-3 font-display text-2xl font-normal uppercase leading-none tracking-tight text-foreground md:text-4xl">
               {liftedOff ? "Lifted off — Flight 215" : "April 12, 2027 · 09:00 UTC"}
@@ -95,10 +96,14 @@ export function DiscoverSection() {
           </p>
         </div>
 
-        <div
+        <div className="relative mt-8">
+          <span className="mono-tag absolute -top-3 right-4 z-10 border border-nav-border bg-background px-2 py-1 text-[10px] uppercase leading-none tracking-[0.35em] text-foreground/90 md:right-8">
+            Flight No. 215
+          </span>
+          <div
           role="timer"
           aria-label="Countdown to the next NOVA-9 launch on April 12, 2027 at 09:00 UTC"
-          className="mt-8 grid grid-cols-2 gap-px border border-nav-border bg-nav-border md:grid-cols-4"
+          className="grid grid-cols-2 gap-px border border-nav-border bg-nav-border md:grid-cols-4"
         >
           {cells.map((cell) => (
             <div
@@ -113,6 +118,7 @@ export function DiscoverSection() {
               </span>
             </div>
           ))}
+          </div>
         </div>
       </div>
     </section>

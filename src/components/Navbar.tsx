@@ -63,7 +63,7 @@ export function Navbar() {
           onClick={() => setMenuOpen(true)}
           aria-label="Open menu"
           aria-expanded={menuOpen}
-          className="flex h-10 w-10 items-center justify-center text-foreground transition-opacity hover:opacity-70"
+          className="flex h-10 w-10 items-center justify-center text-foreground transition-opacity duration-300 hover:opacity-70"
         >
           <Menu className="h-6 w-6" strokeWidth={1.5} />
         </button>
@@ -79,7 +79,7 @@ export function Navbar() {
               <Fragment key={link.label}>
                 <a
                   href={link.href}
-                  className="flex items-center px-6 font-body text-sm tracking-wide text-foreground/80 transition-colors hover:text-foreground"
+                  className="nav-link flex items-center px-6 font-body text-sm tracking-wide text-foreground/80 transition-colors duration-300 hover:text-foreground"
                 >
                   {link.label}
                 </a>
@@ -167,7 +167,7 @@ export function Navbar() {
               type="button"
               onClick={() => setSearchOpen(false)}
               aria-label="Close search"
-              className="flex h-10 w-10 shrink-0 items-center justify-center text-foreground/80 transition-opacity hover:opacity-70"
+              className="flex h-10 w-10 shrink-0 items-center justify-center text-foreground/80 transition-opacity duration-300 hover:opacity-70"
             >
               <X className="h-5 w-5" strokeWidth={1.5} />
             </button>
@@ -192,7 +192,7 @@ export function Navbar() {
               onClick={() => setMenuOpen(false)}
               aria-label="Close menu"
               autoFocus
-              className="flex h-10 w-10 items-center justify-center text-foreground transition-opacity hover:opacity-70"
+              className="flex h-10 w-10 items-center justify-center text-foreground transition-opacity duration-300 hover:opacity-70"
             >
               <X className="h-7 w-7" strokeWidth={1.5} />
             </button>
@@ -208,7 +208,7 @@ export function Navbar() {
                 <span className="font-body text-xs tracking-widest text-muted-foreground">
                   0{index + 1}
                 </span>
-                <span className="font-display text-5xl font-light uppercase leading-none tracking-tighter transition-colors group-hover:text-muted-foreground sm:text-7xl lg:text-8xl">
+                <span className="font-display text-5xl font-light uppercase leading-none tracking-tighter transition-colors duration-300 group-hover:text-muted-foreground sm:text-7xl lg:text-8xl">
                   {link.label}
                 </span>
               </a>

@@ -36,6 +36,7 @@ function TextCard({
   return (
     <article
       id={id}
+      data-reveal
       className={cn(
         "flex scroll-mt-24 flex-col justify-center p-8 sm:p-12",
         className,
@@ -58,7 +59,8 @@ export function RocketScienceSection() {
       <div className="flex justify-center px-8 pb-16 pt-32">
         <h2
           id="science-heading"
-          className="font-display text-[2.5rem] font-light uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
+          data-reveal
+          className="font-display text-[2.9rem] font-light uppercase leading-[0.9] tracking-tighter text-foreground sm:text-[3.5rem] md:text-[6rem] lg:text-[7rem]"
         >
           ROCKET
           <br />
