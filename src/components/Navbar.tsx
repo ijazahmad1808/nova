@@ -3,14 +3,14 @@ import { Menu, Search, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
-  { label: "Programs", href: "#how-it-works" },
-  { label: "Systems", href: "#launch-vehicles" },
-  { label: "Discover", href: "#science" },
+  { label: "Fleet", href: "#fleet" },
+  { label: "Programs", href: "#programs" },
+  { label: "Discover", href: "#discover" },
 ];
 
-/** Inset vertical hairline used between navbar items. */
+/** Inset vertical hairline used between navbar items — spans its row. */
 function VLine({ className }: { className?: string }) {
-  return <span aria-hidden className={cn("w-px bg-nav-border mt-3 mb-3", className)} />;
+  return <span aria-hidden className={cn("w-px self-stretch bg-nav-border", className)} />;
 }
 
 /** Thin horizontal hairline used below the navbar columns. */
@@ -73,7 +73,7 @@ export function Navbar() {
       <div className="hidden h-16 items-stretch md:flex">
         {/* Left — primary navigation */}
         <div className="flex flex-col justify-center">
-          <nav className="flex items-stretch" aria-label="Primary">
+          <nav className="flex h-10 items-stretch" aria-label="Primary">
             <VLine className="ml-3" />
             {LINKS.map((link, index) => (
               <Fragment key={link.label}>
@@ -107,7 +107,7 @@ export function Navbar() {
 
         {/* Right — search + menu */}
         <div className="flex flex-col justify-center">
-          <div className="flex items-stretch">
+          <div className="flex h-10 items-stretch">
             <button
               type="button"
               onClick={() => {
@@ -208,7 +208,7 @@ export function Navbar() {
                 <span className="font-body text-xs tracking-widest text-muted-foreground">
                   0{index + 1}
                 </span>
-                <span className="font-display text-5xl font-extralight uppercase leading-none tracking-tighter transition-colors group-hover:text-muted-foreground sm:text-7xl lg:text-8xl">
+                <span className="font-display text-5xl font-light uppercase leading-none tracking-tighter transition-colors group-hover:text-muted-foreground sm:text-7xl lg:text-8xl">
                   {link.label}
                 </span>
               </a>

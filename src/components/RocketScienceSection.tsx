@@ -58,7 +58,7 @@ export function RocketScienceSection() {
       <div className="flex justify-center px-8 pb-16 pt-32">
         <h2
           id="science-heading"
-          className="font-display text-[2.5rem] font-extralight uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
+          className="font-display text-[2.5rem] font-light uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
         >
           ROCKET
           <br />
@@ -81,7 +81,7 @@ export function RocketScienceSection() {
           <TextCard
             id="how-it-works"
             heading="How do we get to space?"
-            body="Every ascent begins with five decades of flight data. NOVA stacks vertically integrated propulsion, avionics and guidance into a single machine — simulated thousands of times before the hold-down clamps ever release, and proven again on every flight."
+            body="Every ascent begins with five decades of flight data. NOVA stacks propulsion, avionics and guidance into machines simulated thousands of times before launch."
           />
           <HDivider className="py-6" />
           <div className="p-6">
@@ -94,18 +94,21 @@ export function RocketScienceSection() {
           </div>
           <HDivider className="py-6" />
           <div className="p-6">
-            <LazyVideo
-              src="/assets/nova-star.mp4"
-              poster="/assets/nova-star-poster.jpg"
-              ariaLabel="Night sky above a NOVA launch complex"
-              className="h-72 w-full object-cover object-[50%_20%] sm:h-96"
-            />
+            <div className="h-72 w-full overflow-hidden sm:h-96">
+              <img
+                src="/assets/nova-starfield-horizon.jpg"
+                alt="Dense starfield above a teal horizon and dark treeline at the NOVA launch complex"
+                loading="lazy"
+                decoding="async"
+                className="ken-burns h-full w-full object-cover object-[50%_15%]"
+              />
+            </div>
           </div>
           <HDivider className="py-6" />
           <TextCard
             id="launch-vehicles"
             heading="Launch vehicles"
-            body="From the 210-tonne light-lift Kestrel to the heavy-lift Astral class, the NOVA fleet spans low Earth orbit to deep space trajectories. Reusability is engineered into every stage — and reliability is measured on every ascent."
+            body="From the 210-tonne light-lift Kestrel to heavy-lift Astral, the NOVA fleet spans low Earth orbit to deep space. Reusability is engineered into every stage."
           />
         </div>
 
@@ -120,7 +123,7 @@ export function RocketScienceSection() {
           <TextCard
             id="how-it-works"
             heading="How do we get to space?"
-            body="Every ascent begins with five decades of flight data. NOVA stacks vertically integrated propulsion, avionics and guidance into a single machine — simulated thousands of times before the hold-down clamps ever release, and proven again on every flight."
+            body="Every ascent begins with five decades of flight data. NOVA stacks propulsion, avionics and guidance into machines simulated thousands of times before launch."
             className="col-start-2 row-start-1"
           />
 
@@ -139,12 +142,15 @@ export function RocketScienceSection() {
 
           {/* Bottom-left video — spans 2 rows */}
           <div className="col-start-2 row-start-3 row-span-3 h-full p-6">
-            <LazyVideo
-              src="/assets/nova-star.mp4"
-              poster="/assets/nova-star-poster.jpg"
-              ariaLabel="Night sky above a NOVA launch complex"
-              className="h-full w-full object-cover object-[50%_20%]"
-            />
+            <div className="h-full w-full overflow-hidden">
+              <img
+                src="/assets/nova-starfield-horizon.jpg"
+                alt="Dense starfield above a teal horizon and dark treeline at the NOVA launch complex"
+                loading="lazy"
+                decoding="async"
+                className="ken-burns h-full w-full object-cover object-[50%_15%]"
+              />
+            </div>
           </div>
 
           {/* Horizontal divider — right segment column pair */}
@@ -154,7 +160,7 @@ export function RocketScienceSection() {
           <TextCard
             id="launch-vehicles"
             heading="Launch vehicles"
-            body="From the 210-tonne light-lift Kestrel to the heavy-lift Astral class, the NOVA fleet spans low Earth orbit to deep space trajectories. Reusability is engineered into every stage — and reliability is measured on every ascent."
+            body="From the 210-tonne light-lift Kestrel to heavy-lift Astral, the NOVA fleet spans low Earth orbit to deep space. Reusability is engineered into every stage."
             className="col-start-4 row-start-5"
           />
         </div>
