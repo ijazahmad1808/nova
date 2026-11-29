@@ -81,7 +81,7 @@ export function RocketScienceSection() {
           <TextCard
             id="how-it-works"
             heading="How do we get to space?"
-            body="Every ascent begins with five decades of flight data. NOVA stacks vertically integrated propulsion, avionics and guidance into a single machine — simulated thousands of times before the hold-down clamps ever release, and proven again on every flight."
+            body="Every ascent begins with five decades of flight data. NOVA stacks propulsion, avionics and guidance into machines simulated thousands of times before launch."
           />
           <HDivider className="py-6" />
           <div className="p-6">
@@ -105,7 +105,7 @@ export function RocketScienceSection() {
           <TextCard
             id="launch-vehicles"
             heading="Launch vehicles"
-            body="From the 210-tonne light-lift Kestrel to the heavy-lift Astral class, the NOVA fleet spans low Earth orbit to deep space trajectories. Reusability is engineered into every stage — and reliability is measured on every ascent."
+            body="From the 210-tonne light-lift Kestrel to heavy-lift Astral, the NOVA fleet spans low Earth orbit to deep space. Reusability is engineered into every stage."
           />
         </div>
 
@@ -120,7 +120,7 @@ export function RocketScienceSection() {
           <TextCard
             id="how-it-works"
             heading="How do we get to space?"
-            body="Every ascent begins with five decades of flight data. NOVA stacks vertically integrated propulsion, avionics and guidance into a single machine — simulated thousands of times before the hold-down clamps ever release, and proven again on every flight."
+            body="Every ascent begins with five decades of flight data. NOVA stacks propulsion, avionics and guidance into machines simulated thousands of times before launch."
             className="col-start-2 row-start-1"
           />
 
@@ -154,7 +154,7 @@ export function RocketScienceSection() {
           <TextCard
             id="launch-vehicles"
             heading="Launch vehicles"
-            body="From the 210-tonne light-lift Kestrel to the heavy-lift Astral class, the NOVA fleet spans low Earth orbit to deep space trajectories. Reusability is engineered into every stage — and reliability is measured on every ascent."
+            body="From the 210-tonne light-lift Kestrel to heavy-lift Astral, the NOVA fleet spans low Earth orbit to deep space. Reusability is engineered into every stage."
             className="col-start-4 row-start-5"
           />
         </div>
