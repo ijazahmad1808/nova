@@ -208,7 +208,7 @@ export function Navbar() {
                 <span className="font-body text-xs tracking-widest text-muted-foreground">
                   0{index + 1}
                 </span>
-                <span className="font-display text-5xl font-extralight uppercase leading-none tracking-tighter transition-colors group-hover:text-muted-foreground sm:text-7xl lg:text-8xl">
+                <span className="font-display text-5xl font-light uppercase leading-none tracking-tighter transition-colors group-hover:text-muted-foreground sm:text-7xl lg:text-8xl">
                   {link.label}
                 </span>
               </a>

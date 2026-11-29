@@ -58,7 +58,7 @@ export function RocketScienceSection() {
       <div className="flex justify-center px-8 pb-16 pt-32">
         <h2
           id="science-heading"
-          className="font-display text-[2.5rem] font-extralight uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
+          className="font-display text-[2.5rem] font-light uppercase leading-[0.9] tracking-tighter text-foreground md:text-[6rem] lg:text-[7rem]"
         >
           ROCKET
           <br />
