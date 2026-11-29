@@ -34,7 +34,7 @@ export function HeroSection() {
               decades of proven spaceflight excellence.
             </p>
             <a
-              href="#launch-vehicles"
+              href="#fleet"
               className="mt-6 inline-flex items-center gap-4 rounded-none bg-foreground py-1.5 pl-5 pr-1.5 font-body text-sm tracking-wide text-background transition-opacity hover:opacity-90"
             >
               View Our Fleet

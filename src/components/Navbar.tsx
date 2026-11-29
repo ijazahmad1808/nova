@@ -3,9 +3,9 @@ import { Menu, Search, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
-  { label: "Programs", href: "#how-it-works" },
-  { label: "Systems", href: "#launch-vehicles" },
-  { label: "Discover", href: "#science" },
+  { label: "Fleet", href: "#fleet" },
+  { label: "Programs", href: "#programs" },
+  { label: "Discover", href: "#discover" },
 ];
 
 /** Inset vertical hairline used between navbar items — spans its row. */

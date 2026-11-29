@@ -94,12 +94,15 @@ export function RocketScienceSection() {
           </div>
           <HDivider className="py-6" />
           <div className="p-6">
-            <LazyVideo
-              src="/assets/nova-star.mp4"
-              poster="/assets/nova-star-poster.jpg"
-              ariaLabel="Night sky above a NOVA launch complex"
-              className="h-72 w-full object-cover object-[50%_20%] sm:h-96"
-            />
+            <div className="h-72 w-full overflow-hidden sm:h-96">
+              <img
+                src="/assets/nova-starfield-horizon.jpg"
+                alt="Dense starfield above a teal horizon and dark treeline at the NOVA launch complex"
+                loading="lazy"
+                decoding="async"
+                className="ken-burns h-full w-full object-cover object-[50%_15%]"
+              />
+            </div>
           </div>
           <HDivider className="py-6" />
           <TextCard
@@ -139,12 +142,15 @@ export function RocketScienceSection() {
 
           {/* Bottom-left video — spans 2 rows */}
           <div className="col-start-2 row-start-3 row-span-3 h-full p-6">
-            <LazyVideo
-              src="/assets/nova-star.mp4"
-              poster="/assets/nova-star-poster.jpg"
-              ariaLabel="Night sky above a NOVA launch complex"
-              className="h-full w-full object-cover object-[50%_20%]"
-            />
+            <div className="h-full w-full overflow-hidden">
+              <img
+                src="/assets/nova-starfield-horizon.jpg"
+                alt="Dense starfield above a teal horizon and dark treeline at the NOVA launch complex"
+                loading="lazy"
+                decoding="async"
+                className="ken-burns h-full w-full object-cover object-[50%_15%]"
+              />
+            </div>
           </div>
 
           {/* Horizontal divider — right segment column pair */}

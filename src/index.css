@@ -77,3 +77,25 @@
     outline-offset: 2px;
   }
 }
+
+/* Slow ken-burns zoom for the starfield-horizon poster */
+@keyframes ken-burns {
+  from {
+    transform: scale(1.02) translate(0, 0);
+  }
+  to {
+    transform: scale(1.14) translate(-1.2%, -2.4%);
+  }
+}
+
+.ken-burns {
+  animation: ken-burns 24s ease-in-out infinite alternate;
+  transform-origin: 50% 18%;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ken-burns {
+    animation: none;
+  }
+}
