@@ -20,7 +20,7 @@ export function Footer() {
         <a
           href="#top"
           aria-label="NOVA — back to top"
-          className="block select-none whitespace-nowrap font-display text-[clamp(6rem,30vw,20rem)] font-bold leading-[0.8] tracking-tighter text-foreground"
+          className="footer-wordmark block select-none whitespace-nowrap font-display text-[clamp(6rem,30vw,20rem)] font-bold leading-[0.8] tracking-tighter text-foreground"
         >
           NOVA
         </a>
@@ -32,7 +32,7 @@ export function Footer() {
               <a
                 key={link.label}
                 href={link.href}
-                className="font-body text-xs uppercase tracking-[0.3em] text-foreground/80 transition-colors hover:text-foreground"
+                className="nav-link pb-1 font-body text-xs uppercase tracking-[0.3em] text-foreground/80 transition-colors duration-300 hover:text-foreground"
               >
                 {link.label}
               </a>
@@ -40,7 +40,7 @@ export function Footer() {
           </nav>
           <a
             href="mailto:hello@viralmedia.agency"
-            className="font-body text-sm tracking-wide text-foreground/80 underline-offset-4 transition-colors hover:text-foreground hover:underline"
+            className="nav-link pb-1 font-body text-sm tracking-wide text-foreground/80 transition-colors duration-300 hover:text-foreground"
           >
             hello@viralmedia.agency
           </a>

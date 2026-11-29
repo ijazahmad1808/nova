@@ -60,11 +60,27 @@
 
   html {
     scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff #000000;
   }
 
   body {
     @apply bg-background text-foreground font-body antialiased;
     text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  /* Thin white thumb on black track (webkit) */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #ffffff;
+    border-radius: 0;
   }
 
   ::selection {
@@ -75,6 +91,121 @@
   :focus-visible {
     outline: 1px solid hsl(var(--foreground));
     outline-offset: 2px;
+  }
+}
+
+/* ——— Skip to content link (first Tab stop) ——— */
+.skip-link {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  z-index: 100;
+  background: #ffffff;
+  color: #000000;
+  text-decoration: none;
+}
+.skip-link:focus-visible {
+  position: fixed;
+  left: 0.5rem;
+  top: 0.5rem;
+  width: auto;
+  height: auto;
+  padding: 0.75rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  outline: 1px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* ——— Ambient filmic grain — barely-there feTurbulence, never interactive ——— */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='0.6'/></svg>");
+  background-size: 240px 240px;
+}
+
+/* ——— Nav underline sweep — hairline grows scaleX 0→1 from the left ——— */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 1px;
+  width: 100%;
+  background: #ffffff;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 300ms ease-out;
+}
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* ——— Scroll reveal — fade + 12px rise, once each ——— */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 500ms ease-out,
+    transform 500ms ease-out;
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ——— Mission-log marquee — 40s seamless loop ——— */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+}
+
+/* ——— Dotted-leader spec rows (aerospace dossier) ——— */
+.leader {
+  flex: 1 1 auto;
+  min-width: 1.25rem;
+  border-bottom: 1px dotted rgba(255, 255, 255, 0.35);
+  transform: translateY(-0.28em);
+}
+
+/* ——— Monospace accent tag (countdown corner) ——— */
+.mono-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* ——— Outline wordmark fallback: solid white unless text-stroke is supported ——— */
+@supports ((-webkit-text-stroke: 1px #ffffff)) {
+  .footer-wordmark {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.9);
+    color: transparent;
   }
 }
 
@@ -94,8 +225,10 @@
   will-change: transform;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .ken-burns {
-    animation: none;
+/* Hero ghost sub-caption — 1px stroke, transparent fill (calibrated on black) */
+@supports ((-webkit-text-stroke: 1px rgba(255, 255, 255, 0.35))) {
+  .ghost-stroke {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.35);
+    color: transparent;
   }
 }
