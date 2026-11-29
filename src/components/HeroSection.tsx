@@ -6,19 +6,14 @@ export function HeroSection() {
       aria-label="NOVA — Space Launch Systems"
       className="relative h-[calc(100vh-theme(spacing.16))] w-full overflow-hidden bg-background"
     >
-      {/* Background video — fully visible, no overlay/gradient */}
-      <video
-        className="absolute inset-0 h-full w-full object-cover object-[85%_50%] md:object-[75%_50%] lg:object-center"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        poster="/assets/nova-hero-poster.jpg"
-        aria-hidden="true"
-      >
-        <source src="/assets/nova-hero.mp4" type="video/mp4" />
-      </video>
+      {/* Background poster — full-bleed ken-burns, star upper-right; no overlay/gradient */}
+      <img
+        src="/assets/nova-hero.jpg"
+        alt=""
+        role="presentation"
+        decoding="async"
+        className="ken-burns absolute inset-0 h-full w-full object-cover object-[78%_35%] lg:object-center"
+      />
 
       {/* Content overlay */}
       <div className="relative z-10 flex h-full flex-col px-8 pb-24 pt-12">

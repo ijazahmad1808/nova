@@ -39,10 +39,10 @@ export function Footer() {
             ))}
           </nav>
           <a
-            href="mailto:hello@nova.example"
+            href="mailto:hello@viralmedia.agency"
             className="font-body text-sm tracking-wide text-foreground/80 underline-offset-4 transition-colors hover:text-foreground hover:underline"
           >
-            hello@nova.example
+            hello@viralmedia.agency
           </a>
         </div>
 

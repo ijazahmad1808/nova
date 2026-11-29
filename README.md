@@ -15,15 +15,15 @@ npm run preview  # serve the production build
 
 ## Assets
 
-Videos are self-hosted in `public/assets/` (sourced from the motionsites.ai NOVA Space Systems prompt, transcoded to H.264 CRF 26, `+faststart`, audio stripped, with poster frames):
+Media is self-hosted in `public/assets/` (the ignition clip is from the motionsites.ai NOVA Space Systems prompt, transcoded to H.264 CRF 26, `+faststart`, audio stripped, with a poster frame):
 
 | File | Used as |
 | --- | --- |
-| `nova-hero.mp4` | Full-viewport hero background (square starfield letterboxed to 16:9, bars blend into the black page) |
+| `nova-hero.jpg` | Full-bleed hero background — generated 2.36:1 starfield-horizon poster with slow ken-burns zoom |
 | `nova-ignition.mp4` | Rocket Science grid — ignition on the gantry (top-right, spans 2 rows) |
-| `nova-star.mp4` | Rocket Science grid — night-sky starfield reused per brief (bottom-left, spans 2 rows) |
+| `nova-starfield-horizon.jpg` | Rocket Science grid — generated starfield-horizon poster with ken-burns (bottom-left, spans 2 rows) |
 
-Below-the-fold videos load lazily via an IntersectionObserver (`preload="none"` until near the viewport); the hero video is preloaded as the LCP asset.
+The ignition video loads lazily via an IntersectionObserver (`preload="none"` until near the viewport); the hero poster is preloaded as the LCP asset. `public/og-image.jpg` is the social card (1200×630).
 
 ## Deploy
 
